@@ -1,0 +1,15 @@
+{
+  "_comment": "复制本文件为 config.json 并按需修改。source=file 读取单个本地 JSON；source=http 向自建接口发起 GET。程序不会读取其他文件、不会携带 Cookie 或鉴权头。",
+  "source": "file",
+  "path": "data/quota.json",
+  "timeout": 8,
+  "fields": {
+    "available": "available",
+    "used": "used",
+    "ratio": "ratio",
+    "dailyRate": "dailyRate",
+    "packageName": "packageName",
+    "isPaid": "isPaid",
+    "next": "next"
+  }
+}

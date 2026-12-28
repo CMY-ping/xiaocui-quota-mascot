@@ -1,0 +1,8 @@
+# 用户个人配置与运行态产物，不随仓库发布
+config.json
+data/quota.json
+state.json
+mascot.log
+_runtime/
+__pycache__/
+*.pyc

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "xiaocui-quota-mascot",
+  "version": "1.0.0",
+  "description": "桌面额度可视化挂件：读取用户自配的本地 JSON 文件或自建 HTTP 接口，以原创虚拟角色与面板展示额度余量、已用额度和到期信息。独立第三方作品，非平台官方出品，不调用任何私有接口。",
+  "author": {
+    "name": "CMY-ping",
+    "url": "https://github.com/CMY-ping"
+  },
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "小翠额度看板娘",
+          "en": "XiaoCui Quota Mascot"
+        },
+        "description": {
+          "zh": "独立第三方桌面额度可视化挂件：用户自配本地 JSON 或自建 HTTP 数据源，点击角色查看额度面板；不含官方接口调用、自动签到、后台守护或开机自启。",
+          "en": "Independent third-party desktop quota widget: user-configured local JSON or self-hosted HTTP data source, click the mascot to view a quota panel. No private APIs, auto check-in, background daemon or autostart."
+        }
+      }
+    }
+  }
+}

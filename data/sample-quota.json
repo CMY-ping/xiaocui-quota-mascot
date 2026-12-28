@@ -1,0 +1,15 @@
+{
+  "_demo": true,
+  "_note": "示例数据：仅供预览面板样式，非真实额度。请复制为 quota.json 并填入你自己的数值。",
+  "available": 913.23,
+  "used": 766.77,
+  "ratio": 54.4,
+  "dailyRate": 27.38,
+  "packageName": "自定义数据源",
+  "isPaid": false,
+  "next": {
+    "credits": 13.23,
+    "expireAtLocal": "2027/01/18 18:29:06",
+    "daysRemaining": 22
+  }
+}
